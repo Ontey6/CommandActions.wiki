@@ -6,6 +6,14 @@ You can see it by going into chat, typing `/`, and if nothing shows up, also pre
 # What does it do?
 Tab modifies the tab completion of players in different circumstances.
 
+# Turn it on
+To use the tab features, you have to enable the listener in the config:
+
+```yaml
+listeners:
+  tab: true # here
+```
+
 # Groups
 Tab is group-based, so you can have multiple configurations.
 
