@@ -82,7 +82,7 @@ my-group:
 # Permission
 Varies in use, depending on `default`
 
-```
+```yaml
 my-group:
   permission: tab.my-group
 ```
